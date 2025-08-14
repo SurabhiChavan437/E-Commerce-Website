@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <h1>MegaMart</h1>
+            <div class="search-container">
+                <input type="text" id="searchInput" placeholder="Search products...">
+            </div>
+            <ul>
+                <li onclick="filterProducts('all')">HOME</li>
+                <li onclick="filterProducts('men')">MEN</li>
+                <li onclick="filterProducts('women')">WOMEN</li>
+                <li onclick="filterProducts('kids')">KIDS</li>
+                <li onclick="filterProducts('electronics')">ELECTRONICS</li>
+            </ul>
+            <div id="cart">
+                🛒 <span id="cart-count">0</span>
+            </div>
+        </nav>
+    </header>
+    <section id="products">
+        <!-- MEN -->
+        <div class="product men">
+            <img src="images/men1.jpg" alt="Men Product">
+            <h3>Men's Casual T-Shirt</h3>
+            <p>₹499</p>
+            <button onclick="addToCart('Men T-Shirt', 499)">Add to Cart</button>
+        </div>
+        <div class="product men">
+            <img src="images/men2.jpg" alt="Men Product">
+            <h3>Man Comfort Slim Fit Pure Cotton Checked Casual Shirt</h3>
+            <p>₹499</p>
+            <button onclick="addToCart('Men Shirt', 499)">Add to Cart</button>
+        </div>
+        <div class="product men">
+            <img src="images/men3.jpg" alt="Men Product">
+            <h3>Regular Fit Cotton Formal Shirt</h3>
+            <p>₹1399</p>
+            <button onclick="addToCart('Regular Fit Cotton Formal Shirt', 1399)">Add to Cart</button>
+        </div>
+        <div class="product men">
+            <img src="images/men4.jpg" alt="Men Product">
+            <h3>TOPLOT Men Formal Trousers</h3>
+            <p>₹499</p>
+            <button onclick="addToCart('TOPLOT Men Formal Trousers', 499)">Add to Cart</button>
+        </div>
+        <div class="product men">
+            <img src="images/men5.jpg" alt="Men Product">
+            <h3>Mehrang Men's Slim Fit Formal Trousers</h3>
+            <p>₹1399</p>
+            <button onclick="addToCart('Mehrang Mens Slim Fit Formal Trousers', 1399)">Add to Cart</button>
+        </div>
+        <div class="product men">
+            <img src="images/men6.jpg" alt="Men Product">
+            <h3>Trendy Clothing Set with Hoodie & Pants Co-ords for Men</h3>
+            <p>₹999</p>
+            <button onclick="addToCart('Trendy Clothing Set', 999)">Add to Cart</button>
+        </div>
+        <div class="product men">
+            <img src="images/men7.jpg" alt="Men Product">
+            <h3>ZORO Men's Vegan Leather Belt for Men</h3>
+            <p>₹199</p>
+            <button onclick="addToCart('ZORO Mens Vegan Leather Belt', 199)">Add to Cart</button>
+        </div>
+        <div class="product men">
+            <img src="images/men8.jpg" alt="Men Product">
+            <h3>WildHorn Rfid Protected Leather Wallet For Men, Brown</h3>
+            <p>₹296</p>
+            <button onclick="addToCart('WildHorn Leather Wallet', 296)">Add to Cart</button>
+        </div>
+        <div class="product men">
+            <img src="images/men9.jpg" alt="Men Product">
+            <h3>SPIN CART Cotton Premium Handkerchiefs - Pack Of 12</h3>
+            <p>₹299</p>
+            <button onclick="addToCart('SPIN CART Handkerchiefs', 299)">Add to Cart</button>
+        </div>
+        <div class="product men">
+            <img src="images/men10.jpg" alt="Men Product">
+            <h3>FAUSTO Men's Formal Office Work Lace-Up Derby Shoes</h3>
+            <p>₹1299</p>
+            <button onclick="addToCart('FAUSTO Derby Shoes', 1299)">Add to Cart</button>
+        </div>
+
+        <!-- WOMEN -->
+        <div class="product women">
+            <img src="images/women1.jpg" alt="Women Product">
+            <h3>Women's Casual Full Sleeve Crepe Fit & Flare Dress</h3>
+            <p>₹351</p>
+            <button onclick="addToCart('Women Dress', 351)">Add to Cart</button>
+        </div>
+        <div class="product women">
+            <img src="images/women2.jpg" alt="Women Product">
+            <h3>Kanjivaram Silk Saree</h3>
+            <p>₹999</p>
+            <button onclick="addToCart('Kanjivaram Saree', 999)">Add to Cart</button>
+        </div>
+        <div class="product women">
+            <img src="images/women3.jpg" alt="Women Product">
+            <h3>Yashika Women Cotton Saree</h3>
+            <p>₹398</p>
+            <button onclick="addToCart('Cotton Saree', 398)">Add to Cart</button>
+        </div>
+        <div class="product women">
+            <img src="images/women4.jpg" alt="Women Product">
+            <h3>EliteZilla Nighty</h3>
+            <p>₹344</p>
+            <button onclick="addToCart('Nighty', 344)">Add to Cart</button>
+        </div>
+        <div class="product women">
+            <img src="images/women5.jpg" alt="Women Product">
+            <h3>Cotton Heart Printed Night Suit Set</h3>
+            <p>₹899</p>
+            <button onclick="addToCart('Night Suit', 899)">Add to Cart</button>
+        </div>
+        <div class="product women">
+            <img src="images/women6.jpg" alt="Women Product">
+            <h3>Stylish Korean Summer Outfit</h3>
+            <p>₹559</p>
+            <button onclick="addToCart('Korean Outfit', 559)">Add to Cart</button>
+        </div>
+        <div class="product women">
+            <img src="images/women7.jpg" alt="Women Product">
+            <h3>ADISA Women's Cross Body Sling Bag</h3>
+            <p>₹499</p>
+            <button onclick="addToCart('Sling Bag', 499)">Add to Cart</button>
+        </div>
+        <div class="product women">
+            <img src="images/women8.jpg" alt="Women Product">
+            <h3>5 Pcs Combo Butterfly Pearl Necklace Set</h3>
+            <p>₹299</p>
+            <button onclick="addToCart('Necklace Set', 299)">Add to Cart</button>
+        </div>
+        <div class="product women">
+            <img src="images/women9.jpg" alt="Women Product">
+            <h3>LEGAL BRIBE Textured Tote Bag</h3>
+            <p>₹499</p>
+            <button onclick="addToCart('Tote Bag', 499)">Add to Cart</button>
+        </div>
+        <div class="product women">
+            <img src="images/women10.jpg" alt="Women Product">
+            <h3>Women Buckle Sandals</h3>
+            <p>₹949</p>
+            <button onclick="addToCart('Buckle Sandals', 949)">Add to Cart</button>
+        </div>
+
+        <!-- KIDS -->
+        <div class="product kids">
+            <img src="images/kids1.jpg" alt="Kids Product">
+            <h3>Wearilio Sports Jersey And Shorts</h3>
+            <p>₹830</p>
+            <button onclick="addToCart('Sports Jersey', 830)">Add to Cart</button>
+        </div>
+        <div class="product kids">
+            <img src="images/kids2.jpg" alt="Kids Product">
+            <h3>Printed Relaxed Fit Tshirt and Shorts</h3>
+            <p>₹409</p>
+            <button onclick="addToCart('Tshirt and Shorts', 409)">Add to Cart</button>
+        </div>
+        <div class="product kids">
+            <img src="images/kids3.jpg" alt="Kids Product">
+            <h3>Boys Cotton Marvel Shorty Set</h3>
+            <p>₹449</p>
+            <button onclick="addToCart('Marvel Shorty Set', 449)">Add to Cart</button>
+        </div>
+        <div class="product kids">
+            <img src="images/kids4.jpg" alt="Kids Product">
+            <h3>Girl's Lehenga Choli</h3>
+            <p>₹2999</p>
+            <button onclick="addToCart('Lehenga Choli', 2999)">Add to Cart</button>
+        </div>
+        <div class="product kids">
+            <img src="images/kids5.jpg" alt="Kids Product">
+            <h3>Girls Kurta and Sharara Set</h3>
+            <p>₹1969</p>
+            <button onclick="addToCart('Kurta Sharara', 1969)">Add to Cart</button>
+        </div>
+        <div class="product kids">
+            <img src="images/kids6.jpg" alt="Kids Product">
+            <h3>Boys Waistcoat & Pant Set</h3>
+            <p>₹780</p>
+            <button onclick="addToCart('Waistcoat Pant Set', 780)">Add to Cart</button>
+        </div>
+        <div class="product kids">
+            <img src="images/kids7.jpg" alt="Kids Product">
+            <h3>Sank Magic Practice Copybook</h3>
+            <p>₹143</p>
+            <button onclick="addToCart('Copybook', 143)">Add to Cart</button>
+        </div>
+        <div class="product kids">
+            <img src="images/kids8.jpg" alt="Kids Product">
+            <h3>Dancing Cactus Toy</h3>
+            <p>₹339</p>
+            <button onclick="addToCart('Cactus Toy', 339)">Add to Cart</button>
+        </div>
+        <div class="product kids">
+            <img src="images/kids9.jpg" alt="Kids Product">
+            <h3>Collection of Moral Stories For Kids</h3>
+            <p>₹399</p>
+            <button onclick="addToCart('Story Book', 399)">Add to Cart</button>
+        </div>
+        <div class="product kids">
+            <img src="images/kids10.jpg" alt="Kids Product">
+            <h3>6 Pcs Rings Multi-Colour Kids Toys</h3>
+            <p>₹179</p>
+            <button onclick="addToCart('Kids Rings', 179)">Add to Cart</button>
+        </div>
+
+        <!-- ELECTRONICS -->
+        <div class="product electronics">
+            <img src="images/elec1.jpg" alt="Electronic Product">
+            <h3>GOBOULT Q Over Ear Bluetooth Headphones</h3>
+            <p>₹1799</p>
+            <button onclick="addToCart('Bluetooth Headphones', 1799)">Add to Cart</button>
+        </div>
+        <div class="product electronics">
+            <img src="images/elec2.jpg" alt="Electronic Product">
+            <h3>Lenovo V15 G4</h3>
+            <p>₹1499</p>
+            <button onclick="addToCart('Lenovo V15', 1499)">Add to Cart</button>
+        </div>
+        <div class="product electronics">
+            <img src="images/elec3.jpg" alt="Electronic Product">
+            <h3>Laptop HP 15, AMD Ryzen 3 7320U</h3>
+            <p>₹30280</p>
+            <button onclick="addToCart('HP Laptop', 30280)">Add to Cart</button>
+        </div>
+        <div class="product electronics">
+            <img src="images/elec4.jpg" alt="Electronic Product">
+            <h3>Vivo V60 5G</h3>
+            <p>₹38999</p>
+            <button onclick="addToCart('Vivo V60 5G', 38999)">Add to Cart</button>
+        </div>
+        <div class="product electronics">
+            <img src="images/elec5.jpg" alt="Electronic Product">
+            <h3>Samsung Galaxy M06 5G</h3>
+            <p>₹1499</p>
+            <button onclick="addToCart('Samsung Galaxy M06 5G', 1499)">Add to Cart</button>
+        </div>
+        <div class="product electronics">
+            <img src="images/elec6.jpg" alt="Electronic Product">
+            <h3>Noise Pulse Go Buzz Smart Watch</h3>
+            <p>₹1199</p>
+            <button onclick="addToCart('Noise Smart Watch', 1199)">Add to Cart</button>
+        </div>
+        <div class="product electronics">
+            <img src="images/elec7.jpg" alt="Electronic Product">
+            <h3>Type-C Cable | 1.5m Nylon Braided</h3>
+            <p>₹210</p>
+            <button onclick="addToCart('Type-C Cable', 210)">Add to Cart</button>
+        </div>
+        <div class="product electronics">
+            <img src="images/elec8.jpg" alt="Electronic Product">
+            <h3>Orpat OT-512GT Calculator (Black)</h3>
+            <p>₹315</p>
+            <button onclick="addToCart('Calculator', 315)">Add to Cart</button>
+        </div>
+        <div class="product electronics">
+            <img src="images/elec9.jpg" alt="Electronic Product">
+            <h3>GLUN Luggage Weighing Scale</h3>
+            <p>₹249</p>
+            <button onclick="addToCart('Weighing Scale', 249)">Add to Cart</button>
+        </div>
+        <div class="product electronics">
+            <img src="images/elec10.jpg" alt="Electronic Product">
+            <h3>Jilani Bigfun Electronic Keyboard</h3>
+            <p>₹895</p>
+            <button onclick="addToCart('Electronic Keyboard', 895)">Add to Cart</button>
+        </div>
+    </section>
+    <footer>
+        <div class="footer-bottom">
+            <p>© 2025 MegaMart. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
